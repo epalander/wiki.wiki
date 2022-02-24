@@ -1,6 +1,5 @@
 ## Steps to create a new Rails App
-### [New Rails 6 App](https://github.com/epalander/wiki/wiki/New-Rails-6-App)
-* [New Rails 6 App](https://github.com/marcoribi/developer-manual/wiki/New-Rails-6-App)
+* ### [New Rails 6 App](https://github.com/epalander/wiki/wiki/New-Rails-6-App)
 * [New Rails 7 App](https://github.com/marcoribi/developer-manual/wiki/New-Rails-7-App)
 
 ### Terminal commands
